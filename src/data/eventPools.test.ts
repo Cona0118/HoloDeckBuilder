@@ -25,10 +25,10 @@ describe('setRange', () => {
 });
 
 describe('getEventPool', () => {
-  it('셀렉션 컵 풀은 hBP08 + hEB01 + hBP09 세트 전체', () => {
+  it('셀렉션 컵 풀은 hBP09 + hSD20 + hSD21 + hBP10 세트 전체', () => {
     const pool = getEventPool('selection-cup');
     expect(pool).toBeDefined();
-    expect(pool!.sets).toEqual(['hBP08', 'hEB01', 'hBP09']);
+    expect(pool!.sets).toEqual(['hBP09', 'hSD20', 'hSD21', 'hBP10']);
   });
   it('빈/미존재 id는 undefined', () => {
     expect(getEventPool(null)).toBeUndefined();
@@ -42,30 +42,31 @@ describe('getOutOfPoolCards', () => {
 
   it('오시·메인덱이 모두 풀 안이면 빈 배열(=사용 가능)', () => {
     const deck = makeDeck({
-      oshi: card('hBP08-001', 'hBP08'),
+      oshi: card('hBP10-001', 'hBP10'),
       mainDeck: [
         { card: card('hBP09-010', 'hBP09'), count: 4 },
-        { card: card('hEB01-004', 'hEB01'), count: 2 },
+        { card: card('hSD20-002', 'hSD20'), count: 2 },
+        { card: card('hSD21-002', 'hSD21'), count: 2 },
       ],
     });
     expect(getOutOfPoolCards(deck, pool)).toEqual([]);
   });
 
-  it('이전 풀(hBP07·hSD14)의 카드는 이제 풀 외', () => {
+  it('이전 풀(hBP08·hEB01)의 카드는 이제 풀 외', () => {
     const deck = makeDeck({
       mainDeck: [
-        { card: card('hBP07-010', 'hBP07'), count: 1 },
-        { card: card('hSD14-001', 'hSD14'), count: 1 },
+        { card: card('hBP08-010', 'hBP08'), count: 1 },
+        { card: card('hEB01-001', 'hEB01'), count: 1 },
       ],
     });
-    expect(getOutOfPoolCards(deck, pool).map((c) => c.cardNumber)).toEqual(['hBP07-010', 'hSD14-001']);
+    expect(getOutOfPoolCards(deck, pool).map((c) => c.cardNumber)).toEqual(['hBP08-010', 'hEB01-001']);
   });
 
   it('풀 밖 카드만 골라냄', () => {
     const deck = makeDeck({
       mainDeck: [
         { card: card('hBP06-001', 'hBP06'), count: 1 }, // 풀 외
-        { card: card('hBP08-001', 'hBP08'), count: 1 }, // 풀 내
+        { card: card('hBP10-007', 'hBP10'), count: 1 }, // 풀 내
       ],
     });
     const out = getOutOfPoolCards(deck, pool);
@@ -93,11 +94,11 @@ describe('getOutOfPoolCards', () => {
   });
 
   it('세트 밖이라도 개별 허용 카드(cards)면 사용 가능', () => {
-    // hBP01은 세트 풀 밖이지만 hBP01-104(보통 컴퓨터)·hBP01-072(하코스 벨즈, hBP09 재록)는 개별 허용됨
+    // hBP01은 세트 풀 밖이지만 hBP01-104(보통 컴퓨터, 스타터 재록)·hBP01-032(아키 로젠탈, hBP10 재록)는 개별 허용됨
     const deck = makeDeck({
       mainDeck: [
         { card: card('hBP01-104', 'hBP01'), count: 1 },
-        { card: card('hBP01-072', 'hBP01'), count: 1 },
+        { card: card('hBP01-032', 'hBP01'), count: 1 },
       ],
     });
     expect(getOutOfPoolCards(deck, pool)).toEqual([]);
@@ -114,7 +115,7 @@ describe('getOutOfPoolCards', () => {
 describe('isCardInPool', () => {
   const pool = getEventPool('selection-cup')!;
   it('세트 전체 허용', () => {
-    expect(isCardInPool(card('hBP08-050', 'hBP08'), pool)).toBe(true);
+    expect(isCardInPool(card('hBP10-050', 'hBP10'), pool)).toBe(true);
   });
   it('개별 허용 카드', () => {
     expect(isCardInPool(card('hBP01-104', 'hBP01'), pool)).toBe(true);
