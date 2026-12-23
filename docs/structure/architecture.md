@@ -61,15 +61,16 @@ Galaxy Fold 커버(280~344px)·펼침(882px)에서도 카드가 과도하게 작
 
 ## 카드 데이터 계층
 
-- [src/data/cards.ts](../../src/data/cards.ts) — 전 카드 정적 배열 `CARDS`(약 3.1만 줄,
-  hSD01~hSD19 스타터, hBP01~hBP09 부스터, hEB01 엑스트라, hBD24·hPR·hYS01 등). 카드
+- [src/data/cards.ts](../../src/data/cards.ts) — 전 카드 정적 배열 `CARDS`(약 3.7만 줄,
+  hSD01~hSD21 스타터, hBP01~hBP10 부스터, hEB01 엑스트라, hBD24·hPR·hYS01 등). 카드
   데이터의 권위. 번들에 포함되어 JS 청크가 1.2MB를 넘는 알려진 제약이 있다.
 - 이미지 변형 매니페스트 — `scripts/genCardImageVariants.mjs`·`genCheerImageVariants.mjs`가
   `public/images/` 실제 파일명을 스캔해 `src/data/*.generated.ts`를 생성한다. `npm run
   gen:variants`가 `predev`/`prebuild` 훅으로 자동 실행된다.
 - [eventPools.ts](../../src/data/eventPools.ts) — 이벤트컵(대회)별 사용 가능 카드풀 정의.
-  필터 UI는 `SHOW_EVENT_POOL_FILTER=true`로 표시 중이다. 현재 셀렉션 컵은 hBP08·hEB01·hBP09
-  세트 전체와 재록 개별 카드로 구성되며, 공식 `cardsearch/?expansion=sele09` 목록을 기준으로 한다.
+  필터 UI는 `SHOW_EVENT_POOL_FILTER=true`로 표시 중이다. 현재 셀렉션 컵은 2027년 1월
+  대회 기준으로 hBP09·hSD20·hSD21·hBP10 세트 전체와 재록 개별 카드로 구성된다(근거는 파일 주석의
+  공식 대회 페이지).
 
 ## 이미지 처리
 
