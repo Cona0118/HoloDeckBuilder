@@ -92,6 +92,7 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
   "hBP01-032": [
     "/images/hBP01/hBP01-032_C.png",
     "/images/hBP01/hBP01-032_02_C.png",
+    "/images/hBP01/hBP01-032_C_03.png",
     "/images/hBP01/hBP01-032_HR.png",
   ],
   "hBP01-034": [
@@ -105,6 +106,7 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
   "hBP01-038": [
     "/images/hBP01/hBP01-038_C.png",
     "/images/hBP01/hBP01-038_02_C.png",
+    "/images/hBP01/hBP01-038_C_03.png",
   ],
   "hBP01-039": [
     "/images/hBP01/hBP01-039_U.png",
@@ -647,6 +649,7 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
   "hBP03-009": [
     "/images/hBP03/hBP03-009_C.png",
     "/images/hBP03/hBP03-009_02_C.png",
+    "/images/hBP03/hBP03-009_C_03.png",
   ],
   "hBP03-010": [
     "/images/hBP03/hBP03-010_U.png",
@@ -670,6 +673,11 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
     "/images/hBP03/hBP03-015_RR.png",
     "/images/hBP03/hBP03-015_SR.png",
     "/images/hBP03/hBP03-015_UR.png",
+  ],
+  "hBP03-016": [
+    "/images/hBP03/hBP03-016_C.png",
+    "/images/hBP03/hBP03-016_C_02.png",
+    "/images/hBP03/hBP03-016_HR.png",
   ],
   "hBP03-018": [
     "/images/hBP03/hBP03-018_C.png",
@@ -862,6 +870,10 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
     "/images/hBP03/hBP03-072_SR.png",
     "/images/hBP03/hBP03-072_UR.png",
   ],
+  "hBP03-073": [
+    "/images/hBP03/hBP03-073_C.png",
+    "/images/hBP03/hBP03-073_C_02.png",
+  ],
   "hBP03-076": [
     "/images/hBP03/hBP03-076_U.png",
     "/images/hBP03/hBP03-076_P.png",
@@ -990,6 +1002,11 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
     "/images/hBP04/hBP04-019_R.png",
     "/images/hBP04/hBP04-019_SR.png",
   ],
+  "hBP04-020": [
+    "/images/hBP04/hBP04-020_C.png",
+    "/images/hBP04/hBP04-020_C_02.png",
+    "/images/hBP04/hBP04-020_HR.png",
+  ],
   "hBP04-024": [
     "/images/hBP04/hBP04-024_R.png",
     "/images/hBP04/hBP04-024_SR.png",
@@ -1014,6 +1031,11 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
   "hBP04-031": [
     "/images/hBP04/hBP04-031_R.png",
     "/images/hBP04/hBP04-031_SR.png",
+  ],
+  "hBP04-032": [
+    "/images/hBP04/hBP04-032_C.png",
+    "/images/hBP04/hBP04-032_C_02.png",
+    "/images/hBP04/hBP04-032_HR.png",
   ],
   "hBP04-036": [
     "/images/hBP04/hBP04-036_R.png",
@@ -1073,6 +1095,7 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
   "hBP04-050": [
     "/images/hBP04/hBP04-050_C.png",
     "/images/hBP04/hBP04-050_03_C.png",
+    "/images/hBP04/hBP04-050_HR.png",
   ],
   "hBP04-053": [
     "/images/hBP04/hBP04-053_RR.png",
@@ -2108,6 +2131,10 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
     "/images/hBP08/hBP08-093_U.png",
     "/images/hBP08/hBP08-093_S.png",
   ],
+  "hBP08-101": [
+    "/images/hBP08/hBP08-101_U.png",
+    "/images/hBP08/hBP08-101_SR.png",
+  ],
   "hBP09-001": [
     "/images/hBP09/hBP09-001_OSR.png",
     "/images/hBP09/hBP09-001_OUR.png",
@@ -2300,6 +2327,190 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
     "/images/hBP09/hBP09-105_U.png",
     "/images/hBP09/hBP09-105_SR.png",
   ],
+  "hBP10-001": [
+    "/images/hBP10/hBP10-001_OSR.png",
+    "/images/hBP10/hBP10-001_OUR.png",
+  ],
+  "hBP10-002": [
+    "/images/hBP10/hBP10-002_OSR.png",
+    "/images/hBP10/hBP10-002_OUR.png",
+    "/images/hBP10/hBP10-002_SEC.png",
+  ],
+  "hBP10-003": [
+    "/images/hBP10/hBP10-003_OSR.png",
+    "/images/hBP10/hBP10-003_OUR.png",
+    "/images/hBP10/hBP10-003_SEC.png",
+  ],
+  "hBP10-004": [
+    "/images/hBP10/hBP10-004_OSR.png",
+    "/images/hBP10/hBP10-004_OUR.png",
+    "/images/hBP10/hBP10-004_SEC.png",
+  ],
+  "hBP10-005": [
+    "/images/hBP10/hBP10-005_OSR.png",
+    "/images/hBP10/hBP10-005_OUR.png",
+    "/images/hBP10/hBP10-005_SEC.png",
+  ],
+  "hBP10-006": [
+    "/images/hBP10/hBP10-006_OSR.png",
+    "/images/hBP10/hBP10-006_OUR.png",
+  ],
+  "hBP10-011": [
+    "/images/hBP10/hBP10-011_R.png",
+    "/images/hBP10/hBP10-011_SR.png",
+  ],
+  "hBP10-013": [
+    "/images/hBP10/hBP10-013_RR.png",
+    "/images/hBP10/hBP10-013_SR.png",
+    "/images/hBP10/hBP10-013_UR.png",
+  ],
+  "hBP10-016": [
+    "/images/hBP10/hBP10-016_R.png",
+    "/images/hBP10/hBP10-016_SR.png",
+  ],
+  "hBP10-017": [
+    "/images/hBP10/hBP10-017_RR.png",
+    "/images/hBP10/hBP10-017_SR.png",
+    "/images/hBP10/hBP10-017_UR.png",
+  ],
+  "hBP10-018": [
+    "/images/hBP10/hBP10-018_R.png",
+    "/images/hBP10/hBP10-018_SR.png",
+  ],
+  "hBP10-019": [
+    "/images/hBP10/hBP10-019_R.png",
+    "/images/hBP10/hBP10-019_SR.png",
+  ],
+  "hBP10-024": [
+    "/images/hBP10/hBP10-024_R.png",
+    "/images/hBP10/hBP10-024_SR.png",
+  ],
+  "hBP10-026": [
+    "/images/hBP10/hBP10-026_RR.png",
+    "/images/hBP10/hBP10-026_SR.png",
+    "/images/hBP10/hBP10-026_UR.png",
+  ],
+  "hBP10-029": [
+    "/images/hBP10/hBP10-029_R.png",
+    "/images/hBP10/hBP10-029_SR.png",
+  ],
+  "hBP10-030": [
+    "/images/hBP10/hBP10-030_RR.png",
+    "/images/hBP10/hBP10-030_SR.png",
+    "/images/hBP10/hBP10-030_UR.png",
+  ],
+  "hBP10-031": [
+    "/images/hBP10/hBP10-031_R.png",
+    "/images/hBP10/hBP10-031_SR.png",
+  ],
+  "hBP10-032": [
+    "/images/hBP10/hBP10-032_R.png",
+    "/images/hBP10/hBP10-032_SR.png",
+  ],
+  "hBP10-037": [
+    "/images/hBP10/hBP10-037_R.png",
+    "/images/hBP10/hBP10-037_SR.png",
+  ],
+  "hBP10-039": [
+    "/images/hBP10/hBP10-039_RR.png",
+    "/images/hBP10/hBP10-039_SR.png",
+    "/images/hBP10/hBP10-039_UR.png",
+  ],
+  "hBP10-040": [
+    "/images/hBP10/hBP10-040_R.png",
+    "/images/hBP10/hBP10-040_SR.png",
+  ],
+  "hBP10-042": [
+    "/images/hBP10/hBP10-042_R.png",
+    "/images/hBP10/hBP10-042_SR.png",
+  ],
+  "hBP10-044": [
+    "/images/hBP10/hBP10-044_R.png",
+    "/images/hBP10/hBP10-044_SR.png",
+  ],
+  "hBP10-045": [
+    "/images/hBP10/hBP10-045_RR.png",
+    "/images/hBP10/hBP10-045_SR.png",
+    "/images/hBP10/hBP10-045_UR.png",
+  ],
+  "hBP10-050": [
+    "/images/hBP10/hBP10-050_R.png",
+    "/images/hBP10/hBP10-050_SR.png",
+  ],
+  "hBP10-052": [
+    "/images/hBP10/hBP10-052_RR.png",
+    "/images/hBP10/hBP10-052_SR.png",
+    "/images/hBP10/hBP10-052_UR.png",
+  ],
+  "hBP10-054": [
+    "/images/hBP10/hBP10-054_R.png",
+    "/images/hBP10/hBP10-054_SR.png",
+  ],
+  "hBP10-055": [
+    "/images/hBP10/hBP10-055_R.png",
+    "/images/hBP10/hBP10-055_SR.png",
+  ],
+  "hBP10-057": [
+    "/images/hBP10/hBP10-057_R.png",
+    "/images/hBP10/hBP10-057_SR.png",
+  ],
+  "hBP10-058": [
+    "/images/hBP10/hBP10-058_RR.png",
+    "/images/hBP10/hBP10-058_SR.png",
+    "/images/hBP10/hBP10-058_UR.png",
+  ],
+  "hBP10-063": [
+    "/images/hBP10/hBP10-063_R.png",
+    "/images/hBP10/hBP10-063_SR.png",
+  ],
+  "hBP10-065": [
+    "/images/hBP10/hBP10-065_RR.png",
+    "/images/hBP10/hBP10-065_SR.png",
+    "/images/hBP10/hBP10-065_UR.png",
+  ],
+  "hBP10-066": [
+    "/images/hBP10/hBP10-066_R.png",
+    "/images/hBP10/hBP10-066_SR.png",
+  ],
+  "hBP10-067": [
+    "/images/hBP10/hBP10-067_R.png",
+    "/images/hBP10/hBP10-067_SR.png",
+  ],
+  "hBP10-070": [
+    "/images/hBP10/hBP10-070_R.png",
+    "/images/hBP10/hBP10-070_SR.png",
+  ],
+  "hBP10-071": [
+    "/images/hBP10/hBP10-071_RR.png",
+    "/images/hBP10/hBP10-071_SR.png",
+    "/images/hBP10/hBP10-071_UR.png",
+  ],
+  "hBP10-076": [
+    "/images/hBP10/hBP10-076_R.png",
+    "/images/hBP10/hBP10-076_SR.png",
+  ],
+  "hBP10-078": [
+    "/images/hBP10/hBP10-078_RR.png",
+    "/images/hBP10/hBP10-078_SR.png",
+    "/images/hBP10/hBP10-078_UR.png",
+  ],
+  "hBP10-080": [
+    "/images/hBP10/hBP10-080_R.png",
+    "/images/hBP10/hBP10-080_SR.png",
+  ],
+  "hBP10-081": [
+    "/images/hBP10/hBP10-081_R.png",
+    "/images/hBP10/hBP10-081_SR.png",
+  ],
+  "hBP10-083": [
+    "/images/hBP10/hBP10-083_R.png",
+    "/images/hBP10/hBP10-083_SR.png",
+  ],
+  "hBP10-084": [
+    "/images/hBP10/hBP10-084_RR.png",
+    "/images/hBP10/hBP10-084_SR.png",
+    "/images/hBP10/hBP10-084_UR.png",
+  ],
   "hSD01-004": [
     "/images/hSD01/hSD01-004_R.png",
     "/images/hSD01/hSD01-004_P.png",
@@ -2473,6 +2684,7 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
   "hSD10-007": [
     "/images/hSD10/hSD10-007_C.png",
     "/images/hSD10/hSD10-007_C_02.png",
+    "/images/hSD10/hSD10-007_HR.png",
   ],
   "hSD10-009": [
     "/images/hSD10/hSD10-009_RR.png",
@@ -2489,6 +2701,7 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
   "hSD11-002": [
     "/images/hSD11/hSD11-002_C.png",
     "/images/hSD11/hSD11-002_02_C.png",
+    "/images/hSD11/hSD11-002_C_03.png",
   ],
   "hSD11-006": [
     "/images/hSD11/hSD11-006_RR.png",
@@ -2497,6 +2710,7 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
   "hSD11-007": [
     "/images/hSD11/hSD11-007_C.png",
     "/images/hSD11/hSD11-007_C_02.png",
+    "/images/hSD11/hSD11-007_C_03.png",
     "/images/hSD11/hSD11-007_HR.png",
   ],
   "hSD11-009": [
@@ -2523,6 +2737,10 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
     "/images/hSD13/hSD13-007_RR.png",
     "/images/hSD13/hSD13-007_P.png",
   ],
+  "hSD13-008": [
+    "/images/hSD13/hSD13-008_C.png",
+    "/images/hSD13/hSD13-008_HR.png",
+  ],
   "hSD13-013": [
     "/images/hSD13/hSD13-013_RR.png",
     "/images/hSD13/hSD13-013_P.png",
@@ -2530,5 +2748,6 @@ export const CARD_IMAGE_VARIANTS: Record<string, string[]> = {
   "hSD14-010": [
     "/images/hSD14/hSD14-010_C.png",
     "/images/hSD14/hSD14-010_C_02.png",
+    "/images/hSD14/hSD14-010_C_03.png",
   ],
 };
